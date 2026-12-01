@@ -9,7 +9,7 @@ I started this with my co-founder George Xu, and I lead the engineering.
 - 87% accuracy in real-world testing, across five crop-health classes
 - 1.4 seconds per prediction on the Pi
 - $205 in parts
-- Running on two farms in Washington: 21 Acres Farm and Hawthorn Farms
+- Running on 4 farms, including 21 Acres Farm and Hawthorn Farms in Washington
 - 1st place at the 2026 Washington State Science and Engineering Fair
 - Bronze medal at the Genius Olympiad, AI category
 - Provisional patent application filed May 2026
