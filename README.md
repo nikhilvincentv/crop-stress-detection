@@ -6,7 +6,7 @@ I started this with my co-founder George Xu, and I lead the engineering.
 
 ## Results
 
-- 87% accuracy in real-world testing, across five crop-health classes
+- 87% accuracy across five crop-health classes in greenhouse and field tests
 - 1.4 seconds per prediction on the Pi
 - $205 in parts
 - Running on 4 farms, including 21 Acres Farm and Hawthorn Farms in Washington
